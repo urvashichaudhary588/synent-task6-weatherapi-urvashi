@@ -50,7 +50,7 @@ synent-task6-weatherapi-urvashi
 
 # 🔗 GitHub Repository
 
-Repository Link: Coming Soon
+Repository Link: https://github.com/urvashichaudhary588/synent-task6-weatherapi-urvashi.git
 
 ---
 
