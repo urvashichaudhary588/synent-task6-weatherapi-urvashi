@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1 class="title">Weather App ☁️</h1>
+
+  <!-- SEARCH -->
+
+  <div class="search-box">
+
+    <input 
+      type="text"
+      id="search"
+      placeholder="Enter any place"
+    >
+
+    <button onclick="getWeather()">
+      Search
+    </button>
+
+  </div>
+
+  <!-- LOADING -->
+
+  <div id="loading" class="loading"></div>
+
+  <!-- WEATHER -->
+
+  <div class="weather-section">
+
+    <!-- LEFT -->
+
+    <div class="left">
+
+      <h2 id="city" class="city">
+        Welcome 🌤️
+      </h2>
+
+      <p id="date" class="date">
+        Search Any place
+      </p>
+
+      <div class="temp-box">
+
+        <div class="weather-ball"></div>
+
+        <h1 id="temp" class="temp">
+          --°C
+        </h1>
+
+      </div>
+
+      <h3 id="condition" class="condition"></h3>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="right">
+
+      <div class="info">
+        <div class="info-left">
+          <span>💧</span>
+          <p>Humidity</p>
+        </div>
+
+        <span id="humidity">--</span>
+      </div>
+
+      <div class="info">
+        <div class="info-left">
+          <span>🌬️</span>
+          <p>Wind</p>
+        </div>
+
+        <span id="wind">--</span>
+      </div>
+
+      <div class="info">
+        <div class="info-left">
+          <span>🌡️</span>
+          <p>Feels Like</p>
+        </div>
+
+        <span id="feels">--</span>
+      </div>
+
+      <div class="info">
+        <div class="info-left">
+          <span>⏱️</span>
+          <p>Pressure</p>
+        </div>
+
+        <span id="pressure">--</span>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
