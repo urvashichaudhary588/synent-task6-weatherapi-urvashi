@@ -53,9 +53,3 @@ synent-task6-weatherapi-urvashi
 Repository Link: https://github.com/urvashichaudhary588/synent-task6-weatherapi-urvashi.git
 
 ---
-
-# 📹 Demo Video
-
-Demo Video Link: Coming Soon
-
----
